@@ -1,0 +1,20 @@
+body{
+    background-color: #000078;
+    color: white;
+
+}
+
+h1{
+    margin-left: 600px;
+    font-size: 40px;
+}
+
+.clock-card{
+    margin-left: 770px;
+    font-size: 25px;
+}
+
+img{
+    margin-top: 20px;
+    margin-left: 740px;
+}
