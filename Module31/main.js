@@ -36,6 +36,12 @@ console.log("---------------")
 
 // for loop
 for( var i = 0; i < 5 ; i++){
-    
+    console.log("the value of i is" + i);
+
 }
 
+//for in
+var person = {firstname:"betim" , lastname:"text", age: 3};
+
+var text;
+var z;
